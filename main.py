@@ -72,6 +72,11 @@ def main():
         keyboard.release('3')
         time.sleep(0.5)
 
+        keyboard.press('1')
+        time.sleep(0.05)
+        keyboard.release('1')
+        time.sleep(0.5)
+
         print("[Combat] Executing battle logic before icon search...")
         attack_visible_creatures()
 
